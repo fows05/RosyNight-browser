@@ -109,7 +109,7 @@ Yes. Turn off **Holiday Decorations** in **Settings → Appearance**.
 
 | Destination | Placeholder pending repository confirmation |
 | --- | --- |
-| Latest release | `{{REPOSITORY_URL}}/releases/latest` |
+| Latest release | `https://github.com/fows05/RosyNight-browser/releases/latest` |
 | Issues | `{{REPOSITORY_URL}}/issues` |
 | Discussions | `{{REPOSITORY_URL}}/discussions` if enabled |
 | Branding | [RosyNight logo](assets/rosynight-logo.svg) |
