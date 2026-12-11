@@ -6,12 +6,12 @@
 <p align="center">A Windows browser with a customizable workspace, Speed Dial, built-in VPN, and sound effects.</p>
 
 <p align="center">
-  <img src="assets/download-windows-en.svg" alt="Download RosyNight for Windows" width="258">
+  <a href="https://github.com/fows05/RosyNight-browser/releases"><img src="assets/download-windows-en.svg" alt="Download RosyNight for Windows" width="258"></a>
 </p>
 
 <p align="center"><strong>1.2.0</strong> · Windows x64 · <strong>English</strong> · <a href="README.ru.md">Русский</a></p>
 
-[Downloads](#downloads) · [Screenshots](#screenshots) · [Features](#features) · [FAQ](#faq) · [Known limitations](#known-limitations) · [Project links](#project-links)
+[Downloads](#downloads) · [Screenshots](#screenshots) · [Features](#features) · [FAQ](#faq) · [Known limitations](#known-limitations)
 
 ## Screenshots
 
@@ -104,12 +104,3 @@ Yes. Turn off **Holiday Decorations** in **Settings → Appearance**.
 - RosyNight 1.2.0 release builds target Windows x64.
 - Provider restrictions, subscription formats, and extension APIs can affect compatibility.
 - The Setup executable is unsigned under the current build configuration. Windows may show a publisher warning.
-
-## Project links
-
-| Destination | Placeholder pending repository confirmation |
-| --- | --- |
-| Latest release | `https://github.com/fows05/RosyNight-browser/releases/latest` |
-| Issues | `{{REPOSITORY_URL}}/issues` |
-| Discussions | `{{REPOSITORY_URL}}/discussions` if enabled |
-| Branding | [RosyNight logo](assets/rosynight-logo.svg) |
