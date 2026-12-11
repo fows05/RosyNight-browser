@@ -6,7 +6,7 @@
 <p align="center">A Windows browser with a customizable workspace, Speed Dial, built-in VPN, and sound effects.</p>
 
 <p align="center">
-  <a href="#downloads"><img src="assets/download-windows-en.svg" alt="Download RosyNight for Windows" width="258"></a>
+  <img src="assets/download-windows-en.svg" alt="Download RosyNight for Windows" width="258">
 </p>
 
 <p align="center"><strong>1.2.0</strong> · Windows x64 · <strong>English</strong> · <a href="README.ru.md">Русский</a></p>
@@ -60,22 +60,17 @@ Open Rosy Vault from the **R.** icon on New Tab. Use in-game credits to open cas
 
 ## Downloads
 
-> **GitHub release link pending.** The project configuration does not specify a GitHub repository. The download button points here until the official Releases URL is confirmed.
-
-| Windows x64 build | File to look for once the release is published |
+| Windows x64 | File |
 | --- | --- |
-| **Setup** | `RosyNight Browser 1.2.0 Setup.exe` |
-| **Portable** | `RosyNight Browser 1.2.0 Portable.exe` |
+| Setup | `RosyNight Browser 1.2.0 Setup.exe` |
 
-### Install on Windows
+## Install on Windows
 
-1. Open the project’s GitHub Releases page once the official link is available. Download the 1.2.0 **Setup** executable.
+1. Download the 1.2.0 **Setup** executable from the project’s GitHub Releases page.
 2. Close any running RosyNight window, then start Setup. Choose English or Russian and follow the installer prompts.
 3. Launch **RosyNight Browser** from the Start menu or from the desktop shortcut if you selected it.
 
-To run without Setup, launch the **Portable** executable. It uses RosyNight’s normal Windows profile location by default.
-
-### System requirements
+## System requirements
 
 | | Requirement |
 | --- | --- |
@@ -86,7 +81,7 @@ To run without Setup, launch the **Portable** executable. It uses RosyNight’s 
 
 RosyNight brings its own Electron and Chromium runtime. [Electron’s Windows platform support](https://www.electronjs.org/blog/windows-7-to-8-1-deprecation-notice)
 
-### Version information
+## Version information
 
 **RosyNight Browser 1.2.0** · Electron **33.4.11** · Chromium **130.0.6723.191**. See **Settings → About** for the versions reported by the running browser.
 
@@ -108,8 +103,7 @@ Yes. Turn off **Holiday Decorations** in **Settings → Appearance**.
 
 - RosyNight 1.2.0 release builds target Windows x64.
 - Provider restrictions, subscription formats, and extension APIs can affect compatibility.
-- The supplied Setup and Portable executables are unsigned under the current build configuration. Windows may show a publisher warning.
-- The portable launcher runs without installation. It shares the default Windows profile location with Setup installations unless a separate profile is specified.
+- The Setup executable is unsigned under the current build configuration. Windows may show a publisher warning.
 
 ## Project links
 
